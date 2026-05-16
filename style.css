@@ -1,0 +1,325 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height:100%;
+}
+.main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: grid;
+    grid-template-columns: 30% 20% 20% 30%;
+    grid-template-rows: 30% 10% 30% 30%;
+
+    grid-template-areas: 
+    "top-left top-part01 top-part02 right"
+    "top-left top-center top-center right"
+    "top-middle top-center top-center right-buttom"
+    "top-buttom top-buttom buttompart02 right-buttom";
+
+    gap: 10px;
+    padding: 10px;
+    overflow: hidden;
+    border-radius: 10px;
+   
+    
+}
+
+.top-left{
+    background-color: #c9a3ac;
+    grid-area: top-left;
+    border-radius: 10px;
+   
+   
+}
+.top-left {
+    background-image: url("https://im.whatshot.in/img/2022/Nov/istock-901960792-61b7146334820-1667548399.jpeg?w=375&h=375&q=60&wp=1");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    
+}
+
+.top-left img{
+    width: 300x;
+    height: 200px;
+    margin: 150px 0 0 35px;
+    
+}
+.top-middle{
+    background-color: #fefefe;
+    grid-area:  top-middle;
+    position: relative;
+    border-radius: 10px;
+}
+
+.top-middle H1{
+    font-size: 20PX;
+    margin: 20PX 0 0 20px;
+}
+
+.mid img{
+    margin-top: 35px;
+    height: 100px;
+    width: 100px;
+}
+
+.top-middle p{
+    position: absolute;
+    top: 153px;
+    left: 90px;
+   
+}
+
+
+.top-buttom{
+    background-color: #ecb1a3;
+    grid-area: top-buttom;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 10px;
+   
+}
+.box1{
+    width: 40%;
+    height: 100%;
+    
+    background-color: black;
+}
+
+.rightpart {
+    margin-top: 0;
+    position: relative;
+    
+}
+
+.trainerimg{
+    position: absolute;
+  
+bottom: 20px;
+right: 20px;
+display: flex;
+left: 350px;
+gap: 5px;
+}
+
+.trainerimg img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-left: -15px;
+}
+.rightpart h2{
+    font-size: 30px;
+    font-weight: 700;
+    margin-left: 50px;
+    margin-top: -20px;
+}
+
+.rightpart h1{
+    font-size: 60px;
+   margin-left: 50px;
+   margin-top: -10px;
+}
+
+.rightpart h4{
+    font-size: 15px;
+    font-weight: 300;
+    margin-left: 50px;
+}
+.box1 img{
+    height: 200px;
+    width: 280px;
+   
+}
+
+
+
+
+.top-part01{
+    background-color: #fed605;
+    grid-area: top-part01;
+    border-radius: 10px;
+   
+   
+}
+.textpart h3{
+    margin-left: 28px;
+}
+.textpart img{
+    position: relative;
+    left: 20%;
+    top: -25px;
+    height: 100px;
+    width: 100px;
+ 
+}
+.textpart #second-image{
+   width: 100px;
+   height: 100px;
+}
+.top-part01 .toppart img{
+    width: 100px;
+    height: 100px;
+}
+
+
+
+
+.top-part02{
+    background-color: #fefefe;
+    grid-area: top-part02;
+    border-radius: 10px;
+   
+}
+
+.top-part02 #p1{
+    font-size: 20px;
+    margin: 15px 0 0 20px;
+}
+
+.top-part02 #p2{
+    font-size: 20px;
+    margin: 30px 0 0 20px;
+}
+
+.top-part02 #p3{
+    font-size: 20px;
+    margin: 10px 0 0 20px;
+    font-weight: 600;
+}
+
+.top-part02 img{
+   margin-left: 20px;
+   
+    height: 200 PX;
+    width: 250PX;
+}
+
+
+.top-part02 H2{
+    font-size: 30PX;
+    margin-left: 20PX;
+    margin-top: 10px;
+}
+
+.top-center{
+    background-color: darkgrey;
+    grid-area: top-center;
+    border-radius: 10px;
+    
+}
+.top-center img{
+    width: 100%;
+    height: 100%;
+}
+.buttompart02{
+    background-color:  #c9a3ac;
+    grid-column: buttompart02;
+    border-radius: 10px;
+   
+
+}
+
+#girl {
+    position: relative;
+    width: 250px;
+    height: 250px;
+    object-fit: contain; /* This ensures the WHOLE image fits inside without cropping */
+    top: -33px;
+    display: block;
+}
+
+.right{
+    background-color: #fdfdfd;
+    grid-area: right;
+    border-radius: 10px;
+    
+  
+}
+
+.right .top{
+    display: flex;
+}
+
+.right img{
+    height: 10%;
+    width: 10%;
+}
+.right p{
+  
+    font-size: 20px;
+    margin-top: 16px;
+}
+.right h1{
+    font-size: 30px;
+    margin-left: 40PX;
+    margin-bottom: 5px;
+   
+}
+.right .box{
+    width: 80%;
+    height: 40%;
+    background-color: #ecb1a3;
+  margin-left: 50px;
+}
+
+.boxpart01{
+    display: flex;
+}
+.box img{
+    height: 40px;
+    width: 40px;
+    padding: 5px;
+    margin-left: 20px;
+    margin-top: 15px;
+}
+.boxpart01 p{
+    font-size: 15px;
+    margin-top: 18px;
+}
+.box h3{
+    margin-top: 20px;
+    margin-left: 25px;
+    font-weight: 200;
+}
+.right-buttom{
+   
+    background-color: #ecb1a4;
+    grid-area: right-buttom;
+    border-radius: 10px;
+}
+
+.p1 img{
+    height: 100px;
+    width: 100px;
+}
+.right-buttom .p1{
+    display: flex;
+    align-items: center;
+}
+
+.p1 #h{
+   margin-left: 210px;
+}
+
+.p1 p{
+    font-size: 25px;
+    margin-left: 10px;
+}
+
+.p2 img{
+    margin-top: -40px;
+    margin-left: 50px;
+    object-position: center;
+    width: 400px;
+   height: 370px;
+}
